@@ -1,0 +1,382 @@
+{
+  "id": "sun-christineist",
+  "repo_url": "",
+  "viewer_url": "",
+  "manifest_url": "",
+  "museum_copy": {
+    "title": "@christineist Solar Museum",
+    "subtitle": "Community Archive proof-of-search map.",
+    "warning": "Archive terrain, not reputation. Raw coverage ends where the archive/upload/API ends."
+  },
+  "sun": {
+    "id": "sun_719e78963252",
+    "display_name": "christineist",
+    "user_id": "@christineist",
+    "description": "Community Archive-derived proof-of-search sun for @christineist.",
+    "document_count": 18992,
+    "word_count": 313669,
+    "active_days": 952,
+    "emissions": [
+      "Feel",
+      "Think",
+      "Love",
+      "Time",
+      "Want",
+      "Good"
+    ],
+    "generated_at": "2026-06-27T15:42:36.341340+00:00",
+    "color": "#f59e0b",
+    "mass": 12.656
+  },
+  "planets": [
+    {
+      "id": "planet_a01f401e8245",
+      "name": "Feel",
+      "summary": "Archive cluster around feel: 16018 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "feel",
+        "new",
+        "things",
+        "br___ian",
+        "life"
+      ],
+      "artifacts": [
+        {
+          "id": "art_a5a63196a4b0",
+          "title": "Feel receipt from 2024-07-14",
+          "excerpt": "sometimes I meet a cool person who seems like they should/could be my friend, on paper same hobbies same interests etc, and yet there is some uncanny valley effect where they exist on a parallel track a few inches away, an unsurpassable chasm, we never become friends",
+          "source_document_id": "1812364916906471452",
+          "timestamp": "2024-07-14T05:54:02+00:00",
+          "url": "https://x.com/christineist/status/1812364916906471452",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: feel, new, things, br___ian."
+        },
+        {
+          "id": "art_807ffe080483",
+          "title": "Feel receipt from 2024-06-02",
+          "excerpt": "feeling incredibly seen by Francine Van Hove paintings https://t.co/CUmCsLTqQ9",
+          "source_document_id": "1797180600308408522",
+          "timestamp": "2024-06-02T08:16:59+00:00",
+          "url": "https://x.com/christineist/status/1797180600308408522",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: feel, new, things, br___ian."
+        },
+        {
+          "id": "art_cc218f888ec5",
+          "title": "Feel receipt from 2023-06-24",
+          "excerpt": "I have a theory called “darling effect”, where the prettiest girl in the room is given a singular halo effect and everyone loves her and she glows and can do no wrong and when she’s in the room everyone seizes up a little and is aware of her presence and reactions and movements",
+          "source_document_id": "1672424637886525440",
+          "timestamp": "2023-06-24T02:01:20+00:00",
+          "url": "https://x.com/christineist/status/1672424637886525440",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: feel, new, things, br___ian."
+        },
+        {
+          "id": "art_8acc7d095092",
+          "title": "Feel receipt from 2023-12-12",
+          "excerpt": "I'm consistently amazed by how people who meet me at specific point in my life will assume that that is exactly how I have existed my entire life",
+          "source_document_id": "1734633070211301771",
+          "timestamp": "2023-12-12T17:55:26+00:00",
+          "url": "https://x.com/christineist/status/1734633070211301771",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: feel, new, things, br___ian."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_5f54cafe4275",
+      "proof_score": 1,
+      "mass": 37.158,
+      "color": "#14b8a6",
+      "cluster_id": 0
+    },
+    {
+      "id": "planet_62dd83d9a482",
+      "name": "Think",
+      "summary": "Archive cluster around think: 759 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "think",
+        "really",
+        "don",
+        "things",
+        "something"
+      ],
+      "artifacts": [
+        {
+          "id": "art_c35d57b8ff34",
+          "title": "Think receipt from 2024-04-07",
+          "excerpt": "i think if you are exposed to enough beauty you just start believing in god after some time",
+          "source_document_id": "1776875955392500049",
+          "timestamp": "2024-04-07T07:33:35+00:00",
+          "url": "https://x.com/christineist/status/1776875955392500049",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: think, really, don, things."
+        },
+        {
+          "id": "art_5c5d46b42d42",
+          "title": "Think receipt from 2022-02-25",
+          "excerpt": "it is striking to see the difference in representation of Asian men in American vs Chinese media, the guys are so fucking hot in Chinese tv shows, Wong kar wai films etc, vs ‘weird funny short man’ roles, it makes you think what image we are fed as Asian American women",
+          "source_document_id": "1497345025314672643",
+          "timestamp": "2022-02-25T22:57:28+00:00",
+          "url": "https://x.com/christineist/status/1497345025314672643",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: think, really, don, things."
+        },
+        {
+          "id": "art_941704cf2c8c",
+          "title": "Think receipt from 2023-12-27",
+          "excerpt": "I think the earlier a kid figures out that the world doesn’t necessarily make sense, follow rules, or have one system of logic the better off they are",
+          "source_document_id": "1740067821764346062",
+          "timestamp": "2023-12-27T17:51:12+00:00",
+          "url": "https://x.com/christineist/status/1740067821764346062",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: think, really, don, things."
+        },
+        {
+          "id": "art_d1b884478d66",
+          "title": "Think receipt from 2023-11-03",
+          "excerpt": "I think a nontrivial amount of whether or not relationships succeed long term is how calming you find their face",
+          "source_document_id": "1720495046317715879",
+          "timestamp": "2023-11-03T17:35:58+00:00",
+          "url": "https://x.com/christineist/status/1720495046317715879",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: think, really, don, things."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_53a5c23fc989",
+      "proof_score": 1,
+      "mass": 30.093,
+      "color": "#f59e0b",
+      "cluster_id": 1
+    },
+    {
+      "id": "planet_d5849252b387",
+      "name": "Love",
+      "summary": "Archive cluster around love: 649 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "love",
+        "thank",
+        "these",
+        "other",
+        "hear"
+      ],
+      "artifacts": [
+        {
+          "id": "art_61398671445f",
+          "title": "Love receipt from 2024-04-18",
+          "excerpt": "oh my god what a love story https://t.co/jImwmoip4t https://t.co/LY3eT4sVTg",
+          "source_document_id": "1780801621011685885",
+          "timestamp": "2024-04-18T03:32:46+00:00",
+          "url": "https://x.com/christineist/status/1780801621011685885",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: love, thank, these, other."
+        },
+        {
+          "id": "art_8473ccd0930e",
+          "title": "Love receipt from 2024-04-15",
+          "excerpt": "wires that I often get crossed with love: \n\nadmiration \nintellectual compatibility \nego fodder \ngreat sex \ngreat friendship",
+          "source_document_id": "1779733714152702124",
+          "timestamp": "2024-04-15T04:49:17+00:00",
+          "url": "https://x.com/christineist/status/1779733714152702124",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: love, thank, these, other."
+        },
+        {
+          "id": "art_48eed8e3758b",
+          "title": "Love receipt from 2024-05-14",
+          "excerpt": "\"your desire for status is inversely correlated with the degree of unconditional love you receive in your day-to-day real life\" \n\nfantastic new essay from @kasratweets https://t.co/CAvzhMIdSE",
+          "source_document_id": "1790530430317506689",
+          "timestamp": "2024-05-14T23:51:35+00:00",
+          "url": "https://x.com/christineist/status/1790530430317506689",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: love, thank, these, other."
+        },
+        {
+          "id": "art_69b48d1a1038",
+          "title": "Love receipt from 2022-12-10",
+          "excerpt": "guys really love having a gf",
+          "source_document_id": "1601453073649782784",
+          "timestamp": "2022-12-10T05:45:40+00:00",
+          "url": "https://x.com/christineist/status/1601453073649782784",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: love, thank, these, other."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_cb7391d72448",
+      "proof_score": 0.998,
+      "mass": 28.213,
+      "color": "#8b5cf6",
+      "cluster_id": 2
+    },
+    {
+      "id": "planet_095019d233e4",
+      "name": "Time",
+      "summary": "Archive cluster around time: 570 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "time",
+        "over",
+        "next",
+        "every",
+        "want"
+      ],
+      "artifacts": [
+        {
+          "id": "art_85838f5ed273",
+          "title": "Time receipt from 2023-07-25",
+          "excerpt": "being in your late twenties is a scary time because you start to see how decisions and decision making skills compound over time and people are actually having real life consequences/benefits because of it",
+          "source_document_id": "1683951437716549636",
+          "timestamp": "2023-07-25T21:24:43+00:00",
+          "url": "https://x.com/christineist/status/1683951437716549636",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: time, over, next, every."
+        },
+        {
+          "id": "art_39800723520d",
+          "title": "Time receipt from 2023-08-12",
+          "excerpt": "one time a guy was hitting on me and I was feeling nervous and I said something insecure and he said what? and in that moment I swear I could see the mental image he had of me as a goddess-like figure wavering. I took it back, the illusion resumed, and since then I have been",
+          "source_document_id": "1690391528932507649",
+          "timestamp": "2023-08-12T15:55:21+00:00",
+          "url": "https://x.com/christineist/status/1690391528932507649",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: time, over, next, every."
+        },
+        {
+          "id": "art_7af6379a8238",
+          "title": "Time receipt from 2024-08-20",
+          "excerpt": "anyone who makes stuff knows that no one cares most of the time",
+          "source_document_id": "1825936977335824671",
+          "timestamp": "2024-08-20T16:44:34+00:00",
+          "url": "https://x.com/christineist/status/1825936977335824671",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: time, over, next, every."
+        },
+        {
+          "id": "art_1a274d1734b0",
+          "title": "Time receipt from 2024-05-05",
+          "excerpt": "it doesn't actually work to move to be close to your friends because people move around all the time, so you just end up tailing them everywhere. it works better to choose a place you like that has the type of human and cultural atmosphere you like",
+          "source_document_id": "1787216296993804657",
+          "timestamp": "2024-05-05T20:22:24+00:00",
+          "url": "https://x.com/christineist/status/1787216296993804657",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: time, over, next, every."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_67761b0cc014",
+      "proof_score": 0.985,
+      "mass": 29.069,
+      "color": "#06b6d4",
+      "cluster_id": 3
+    },
+    {
+      "id": "planet_c585893f7ee5",
+      "name": "Want",
+      "summary": "Archive cluster around want: 507 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "want",
+        "don",
+        "friends",
+        "life",
+        "know"
+      ],
+      "artifacts": [
+        {
+          "id": "art_a1060eba2a96",
+          "title": "Want receipt from 2022-06-13",
+          "excerpt": "after college there should a year or two of career rotation where you explore totally different careers, 3 months each, so you know if you want to be an investment banker, a carpenter, a psychiatrist, an artist, an engineer, a beach bum, real estate agent, or a diplomat",
+          "source_document_id": "1536465560287911936",
+          "timestamp": "2022-06-13T21:48:30+00:00",
+          "url": "https://x.com/christineist/status/1536465560287911936",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: want, don, friends, life."
+        },
+        {
+          "id": "art_81cd6178dd6b",
+          "title": "Want receipt from 2023-07-20",
+          "excerpt": "I want to hear stories about how people went from insecure lovers in insecure relationships to secure lovers in secure relationships. no more hero's journey, I want lover's journey",
+          "source_document_id": "1682133841832738816",
+          "timestamp": "2023-07-20T21:02:15+00:00",
+          "url": "https://x.com/christineist/status/1682133841832738816",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: want, don, friends, life."
+        },
+        {
+          "id": "art_230d8c04e4db",
+          "title": "Want receipt from 2024-03-11",
+          "excerpt": "girls: I want a baby so I can nurture them and give them life\nguys: The bloodline shall continue",
+          "source_document_id": "1767219184155738240",
+          "timestamp": "2024-03-11T16:01:01+00:00",
+          "url": "https://x.com/christineist/status/1767219184155738240",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: want, don, friends, life."
+        },
+        {
+          "id": "art_189d8f63d991",
+          "title": "Want receipt from 2023-12-19",
+          "excerpt": "I want to hear stories of how someone believing in you changed your life trajectory. \n\nHow did they believe in you? What did they do? https://t.co/5HRlhvYEwi",
+          "source_document_id": "1737151912523542741",
+          "timestamp": "2023-12-19T16:44:25+00:00",
+          "url": "https://x.com/christineist/status/1737151912523542741",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: want, don, friends, life."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_55b43fca997c",
+      "proof_score": 0.973,
+      "mass": 28.492,
+      "color": "#f43f5e",
+      "cluster_id": 4
+    },
+    {
+      "id": "planet_523e3415d4f9",
+      "name": "Good",
+      "summary": "Archive cluster around good: 489 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "good",
+        "things",
+        "really",
+        "friends",
+        "know"
+      ],
+      "artifacts": [
+        {
+          "id": "art_eb436177f39b",
+          "title": "Good receipt from 2023-08-06",
+          "excerpt": "how to make friends as good as the ones I have from college",
+          "source_document_id": "1688240707482624000",
+          "timestamp": "2023-08-06T17:28:45+00:00",
+          "url": "https://x.com/christineist/status/1688240707482624000",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: good, things, really, friends."
+        },
+        {
+          "id": "art_33d0d75dcba5",
+          "title": "Good receipt from 2024-07-11",
+          "excerpt": "saying goodbye is sad but holding on forever will only cause rot. we cannot hold onto good times only thank them for blessing us with their presence",
+          "source_document_id": "1811550812772139401",
+          "timestamp": "2024-07-11T23:59:05+00:00",
+          "url": "https://x.com/christineist/status/1811550812772139401",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: good, things, really, friends."
+        },
+        {
+          "id": "art_13afd079dad3",
+          "title": "Good receipt from 2024-04-29",
+          "excerpt": "GUYS we have a 2ND RELATIONSHIP from twitter dating app🥳🥳🥳 congrats congrats good work everyone!!",
+          "source_document_id": "1785023827606638821",
+          "timestamp": "2024-04-29T19:10:19+00:00",
+          "url": "https://x.com/christineist/status/1785023827606638821",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: good, things, really, friends."
+        },
+        {
+          "id": "art_14752df8a2ac",
+          "title": "Good receipt from 2023-06-26",
+          "excerpt": "I'm just going to keep creating different things until I figure out what I'm good at",
+          "source_document_id": "1673473197247991808",
+          "timestamp": "2023-06-26T23:27:56+00:00",
+          "url": "https://x.com/christineist/status/1673473197247991808",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: good, things, really, friends."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_a324b905389d",
+      "proof_score": 0.969,
+      "mass": 27.601,
+      "color": "#84cc16",
+      "cluster_id": 5
+    }
+  ],
+  "provenance": {
+    "builder": "community-solar-systems-factory",
+    "source": "Community Archive raw archive + Supabase incremental dumps",
+    "archive_file": "data/archive.json",
+    "archive_posts": "data/archive_posts.jsonl",
+    "updates_dir": "data/updates",
+    "merged_posts": "data/merged_posts.jsonl",
+    "trust_os_mapping": {
+      "sun": "account corpus gravity center",
+      "planet": "visitable topic cluster",
+      "artifact": "dated quote-backed archive receipt"
+    }
+  }
+}
